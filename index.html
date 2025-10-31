@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AHMAD ∆ TOOLS™— </title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071627;
+      --card:#06202a;
+      --accent:#00f0ff;
+      --accent-2:#25d07f;
+      --glass: rgba(255,255,255,0.03);
+      --neon: 0 0 18px rgba(0,240,255,0.18), 0 0 48px rgba(0,240,255,0.08);
+      --border: 2px solid rgba(0,240,255,0.18);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Montserrat, system-ui, sans-serif; background: radial-gradient(1000px 400px at 10% 10%, rgba(0,240,255,0.02), transparent), linear-gradient(180deg,#071627 0%, #041221 100%); color:#bfeef4;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; padding-bottom:60px;
+    }
+
+    header{padding:28px 18px 6px; text-align:center}
+    .brand{
+      font-family:'Press Start 2P', monospace; color:var(--accent); font-size:24px; letter-spacing:1px; text-shadow: 0 0 18px rgba(0,240,255,0.12);
+    }
+    .subtitle{color:#9fe9ef; opacity:0.85; margin-top:6px; font-weight:600}
+
+    .container{max-width:1100px; margin:18px auto; padding:10px}
+
+    /* grid of icons */
+    .grid{
+      display:grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap:16px; align-items:start; justify-items:center; margin:18px 6px;
+    }
+    .tool{
+      width:86px; height:86px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8px; position:relative; box-shadow: var(--neon);
+      border: 2px solid rgba(0,240,255,0.12);
+      transition:transform .14s ease, box-shadow .14s ease;
+    }
+    .tool:hover{transform:translateY(-6px) scale(1.02); box-shadow: 0 8px 30px rgba(0,240,255,0.08);}
+    .tool .icon{width:48px; height:48px; border-radius:10px; background:linear-gradient(135deg,#0b3240,#06313a); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:20px}
+    .tool .label{font-size:10px; text-align:center; margin-top:6px; color:#bfeef4}
+
+    /* big row sections */
+    .section{margin-top:22px; padding:14px; border-radius:12px}
+
+    /* join button */
+    .cta{display:flex; justify-content:center; margin:22px 0}
+    .btn{background:linear-gradient(180deg,var(--accent-2), #00c88a); color:#01301f; padding:10px 18px; border-radius:8px; font-weight:700; text-decoration:none}
+
+    footer{margin-top:24px; text-align:center; color:#7fd9d8; opacity:0.95}
+
+    /* report form */
+    .report{max-width:980px; margin:22px auto; border-radius:12px; padding:18px; border:2px solid rgba(0,240,255,0.14); background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(255,255,255,0.01));}
+    .report h2{font-family:'Press Start 2P'; color:var(--accent); font-size:18px; text-align:center}
+    .form-row{display:flex; gap:12px; margin-top:12px}
+    .form-row input, .form-row textarea{flex:1; padding:10px; background:transparent; border:1px solid rgba(255,255,255,0.06); color:#c8ffff; border-radius:6px; min-height:44px}
+    .form-row textarea{min-height:90px; resize:vertical}
+    .submit{display:block; margin:10px auto 0; padding:8px 18px; border-radius:8px; background:linear-gradient(180deg,#16c66f,#00a35a); color:white; border:none; font-weight:700}
+
+    /* responsive tweaks */
+    @media (max-width:420px){
+      .brand{font-size:18px}
+      .grid{gap:12px}
+      .tool{width:84px;height:84px}
+    }
+
+    /* optional big hero neon */
+    .hero{
+      margin:8px auto 12px; padding:18px; text-align:center; border-radius:14px; max-width:920px;
+      box-shadow: 0 6px 50px rgba(3,40,50,0.15);
+      border: 2px solid rgba(0,240,255,0.06);
+      background: linear-gradient(180deg, rgba(0,0,0,0.22), rgba(255,255,255,0.01));
+    }
+    .hero h1{font-family:'Press Start 2P'; font-size:28px; color:var(--accent); margin:0 0 6px}
+    .hero p{margin:0; opacity:0.9}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">AHMAD ∆ TOOLS</div>
+    <div class="subtitle">Welcome To Our official Toolkit V 1.0</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>AHMAD ∆ TOOLS</h1>
+      <p>Collection of web utilities</p>
+    </section>
+
+    <section aria-label="tools">
+ <!-- START tools grid (paste this over your existing toolGrid) -->
+<div class="grid" id="toolGrid">
+
+  <!-- 1 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Quran Recitation">
+      <div class="icon">
+        <!-- PUT_IMAGE_URL_OR_EMOJI_HERE : either an image URL or an emoji like 📖 -->
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Quran Recitation">
+      </div>
+    </a>
+    <div class="label">Quran Recitation</div>
+  </div>
+
+  <!-- 2 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Temp Mail">
+      <div class="icon">
+        <!-- If you want emoji, replace <img> with just emoji text: e.g. <div class="icon">📩</div> -->
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Temp Mail">
+      </div>
+    </a>
+    <div class="label">Temp Mail</div>
+  </div>
+
+  <!-- 3 — SMS Bomber (example with your PNG already) -->
+  <div class="tool">
+    <a class="icon-link" href="https://sms-bomber-by-ahmad.vercel.app/" target="_blank" title="SMS Bomber">
+      <div class="icon">
+        <img src="https://sanishtech.com/i/nhGXZbOTump.png" alt="SMS Bomber Logo">
+      </div>
+    </a>
+    <div class="label">SMS Bomber</div>
+  </div>
+
+  <!-- 4 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Image Link Creator">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Image Link Creator">
+      </div>
+    </a>
+    <div class="label">Image Link Creator</div>
+  </div>
+
+  <!-- 5 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="HTML Encryptor">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="HTML Encryptor">
+      </div>
+    </a>
+    <div class="label">HTML Encryptor</div>
+  </div>
+
+  <!-- 6 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="HTML Editor">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="HTML Editor">
+      </div>
+    </a>
+    <div class="label">HTML Editor</div>
+  </div>
+
+  <!-- 7 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Whatsapp Ban Tool">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Whatsapp Ban Tool">
+      </div>
+    </a>
+    <div class="label">Whatsapp Ban Tool</div>
+  </div>
+
+  <!-- 8 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Apk Store">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Apk Store">
+      </div>
+    </a>
+    <div class="label">Apk Store</div>
+  </div>
+
+  <!-- 9 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Link Locker">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Link Locker">
+      </div>
+    </a>
+    <div class="label">Link Locker</div>
+  </div>
+
+  <!-- 10 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="CapCut Pro">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="CapCut Pro">
+      </div>
+    </a>
+    <div class="label">CapCut Pro</div>
+  </div>
+
+  <!-- 11 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Link Shortener">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Link Shortener">
+      </div>
+    </a>
+    <div class="label">Link Shortener</div>
+  </div>
+
+  <!-- 12 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Thumbnail Saver">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Thumbnail Saver">
+      </div>
+    </a>
+    <div class="label">Thumbnail Saver</div>
+  </div>
+
+  <!-- 13 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Stylish Font Maker">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Stylish Font Maker">
+      </div>
+    </a>
+    <div class="label">Stylish Font Maker</div>
+  </div>
+
+  <!-- 14 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="1200+ LR Presets">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="LR Presets">
+      </div>
+    </a>
+    <div class="label">1200+ LR Presets</div>
+  </div>
+
+  <!-- 15 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Tiktok Downloader">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Tiktok Downloader">
+      </div>
+    </a>
+    <div class="label">Tiktok Downloader</div>
+  </div>
+
+  <!-- 16 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Text To Speech">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Text To Speech">
+      </div>
+    </a>
+    <div class="label">Text To Speech</div>
+  </div>
+
+  <!-- 17 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Web Cloner">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Web Cloner">
+      </div>
+    </a>
+    <div class="label">Web Cloner</div>
+  </div>
+
+  <!-- 18 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Text To File">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Text To File">
+      </div>
+    </a>
+    <div class="label">Text To File</div>
+  </div>
+
+  <!-- 19 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Remini Pro">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Remini Pro">
+      </div>
+    </a>
+    <div class="label">Remini Pro</div>
+  </div>
+
+  <!-- 20 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Whatsapp Bot">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Whatsapp Bot">
+      </div>
+    </a>
+    <div class="label">Whatsapp Bot</div>
+  </div>
+
+  <!-- 21 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="App Creator">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="App Creator">
+      </div>
+    </a>
+    <div class="label">App Creator</div>
+  </div>
+
+  <!-- 22 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Reels Downloader">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Reels Downloader">
+      </div>
+    </a>
+    <div class="label">Reels Downloader</div>
+  </div>
+
+  <!-- 23 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Ai Logo Maker">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Ai Logo Maker">
+      </div>
+    </a>
+    <div class="label">Ai Logo Maker</div>
+  </div>
+
+  <!-- 24 -->
+  <div class="tool">
+    <a class="icon-link" href="PUT_TOOL_URL_HERE" target="_blank" title="Website Creator">
+      <div class="icon">
+        <img src="PUT_IMAGE_URL_OR_EMOJI_HERE" alt="Website Creator">
+      </div>
+    </a>
+    <div class="label">Website Creator</div>
+    </div>
+    </section>
+
+    <div class="cta"><a class="btn" href="https://whatsapp.com/channel/0029VbBH4kwFi8xflhCWkS37">Join our Hacking Channel</a></div>
+
+    <footer>© Developed By Ahmad Hassan Bhatti | BHATTI HACKS</footer>
+
+    <section class="report" aria-label="report">
+      <h2>Report a Bug or Suggestion</h2>
+      <form id="reportForm" onsubmit="return handleSubmit(event)">
+        <div class="form-row">
+          <input type="email" id="email" placeholder="abc@gmail.com" required />
+        </div>
+        <div class="form-row">
+          <textarea id="message" placeholder="Describe the bug or suggestion..." required></textarea>
+        </div>
+        <button class="submit" type="submit">Submit Your Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const msg = document.getElementById('message').value;
+      // In a real site you'd send this to your server. For demo we'll just show an alert.
+      alert('Thanks! Your message was submitted.\nEmail: '+email+'\nMessage: '+ (msg.length>80? msg.substring(0,80)+'...': msg));
+      document.getElementById('reportForm').reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
